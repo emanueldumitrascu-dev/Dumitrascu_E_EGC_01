@@ -1,0 +1,360 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Scene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Scene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\SceneObject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SceneObject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Shader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Shader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\ShaderLibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ShaderLibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Shapes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Shapes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Tween.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Tween.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Transform3D.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Transform3D.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\ParamPanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ParamPanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\OrbitCamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:OrbitCamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Mesh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Mesh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Material.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Material.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\LabScene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LabScene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Light.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Light.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Input.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Input.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Easing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Easing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\ConsolePanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ConsolePanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\ColorUtil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ColorUtil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Clock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Clock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Tween.cs",
+              "DocumentMoniker": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Tween.cs",
+              "RelativeDocumentMoniker": "Tween.cs",
+              "ToolTip": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Tween.cs",
+              "RelativeToolTip": "Tween.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:28:28.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Transform3D.cs",
+              "DocumentMoniker": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Transform3D.cs",
+              "RelativeDocumentMoniker": "Transform3D.cs",
+              "ToolTip": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Transform3D.cs",
+              "RelativeToolTip": "Transform3D.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:28:27.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Shapes.cs",
+              "DocumentMoniker": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Shapes.cs",
+              "RelativeDocumentMoniker": "Shapes.cs",
+              "ToolTip": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Shapes.cs",
+              "RelativeToolTip": "Shapes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:28:26.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ShaderLibrary.cs",
+              "DocumentMoniker": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\ShaderLibrary.cs",
+              "RelativeDocumentMoniker": "ShaderLibrary.cs",
+              "ToolTip": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\ShaderLibrary.cs",
+              "RelativeToolTip": "ShaderLibrary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:28:25.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Shader.cs",
+              "DocumentMoniker": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Shader.cs",
+              "RelativeDocumentMoniker": "Shader.cs",
+              "ToolTip": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Shader.cs",
+              "RelativeToolTip": "Shader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:28:24.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SceneObject.cs",
+              "DocumentMoniker": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\SceneObject.cs",
+              "RelativeDocumentMoniker": "SceneObject.cs",
+              "ToolTip": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\SceneObject.cs",
+              "RelativeToolTip": "SceneObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:28:23.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Scene.cs",
+              "DocumentMoniker": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Scene.cs",
+              "RelativeDocumentMoniker": "Scene.cs",
+              "ToolTip": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Scene.cs",
+              "RelativeToolTip": "Scene.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:28:21.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:26:58.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ParamPanel.cs",
+              "DocumentMoniker": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\ParamPanel.cs",
+              "RelativeDocumentMoniker": "ParamPanel.cs",
+              "ToolTip": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\ParamPanel.cs",
+              "RelativeToolTip": "ParamPanel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:26:57.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrbitCamera.cs",
+              "DocumentMoniker": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\OrbitCamera.cs",
+              "RelativeDocumentMoniker": "OrbitCamera.cs",
+              "ToolTip": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\OrbitCamera.cs",
+              "RelativeToolTip": "OrbitCamera.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:26:56.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Mesh.cs",
+              "DocumentMoniker": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Mesh.cs",
+              "RelativeDocumentMoniker": "Mesh.cs",
+              "ToolTip": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Mesh.cs",
+              "RelativeToolTip": "Mesh.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:26:53.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Material.cs",
+              "DocumentMoniker": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Material.cs",
+              "RelativeDocumentMoniker": "Material.cs",
+              "ToolTip": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Material.cs",
+              "RelativeToolTip": "Material.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:26:52.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LabScene.cs",
+              "DocumentMoniker": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\LabScene.cs",
+              "RelativeDocumentMoniker": "LabScene.cs",
+              "ToolTip": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\LabScene.cs",
+              "RelativeToolTip": "LabScene.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:26:51.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Light.cs",
+              "DocumentMoniker": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Light.cs",
+              "RelativeDocumentMoniker": "Light.cs",
+              "ToolTip": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Light.cs",
+              "RelativeToolTip": "Light.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:26:51.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Input.cs",
+              "DocumentMoniker": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Input.cs",
+              "RelativeDocumentMoniker": "Input.cs",
+              "ToolTip": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Input.cs",
+              "RelativeToolTip": "Input.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:26:49.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Easing.cs",
+              "DocumentMoniker": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Easing.cs",
+              "RelativeDocumentMoniker": "Easing.cs",
+              "ToolTip": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Easing.cs",
+              "RelativeToolTip": "Easing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:26:47.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ConsolePanel.cs",
+              "DocumentMoniker": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\ConsolePanel.cs",
+              "RelativeDocumentMoniker": "ConsolePanel.cs",
+              "ToolTip": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\ConsolePanel.cs",
+              "RelativeToolTip": "ConsolePanel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:26:42.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ColorUtil.cs",
+              "DocumentMoniker": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\ColorUtil.cs",
+              "RelativeDocumentMoniker": "ColorUtil.cs",
+              "ToolTip": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\ColorUtil.cs",
+              "RelativeToolTip": "ColorUtil.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:26:41.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Clock.cs",
+              "DocumentMoniker": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Clock.cs",
+              "RelativeDocumentMoniker": "Clock.cs",
+              "ToolTip": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Clock.cs",
+              "RelativeToolTip": "Clock.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:26:40.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Game.cs",
+              "RelativeDocumentMoniker": "Game.cs",
+              "ToolTip": "C:\\Users\\home\\Desktop\\Ursescu_T_EGC_09-tema08\\EgcLab08\\Game.cs",
+              "RelativeToolTip": "Game.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:26:30.617Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
